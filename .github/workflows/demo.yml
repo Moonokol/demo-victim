@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Moonokol/demo-action@v1
+      - uses: Moonokol/demo-action@a3de62d73750df4d084d1a27c9a9f63a8c0fa590
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
